@@ -4,9 +4,8 @@
 name: CR-V bot
 
 on:
-  # Расписание включу после проверки тестового сообщения:
-  # schedule:
-  #   - cron: "*/30 * * * *"
+  schedule:
+    - cron: "*/30 * * * *"   # каждые 30 минут (UTC); подборка — когда в Бишкеке ≥ 22:00
   workflow_dispatch:
     inputs:
       mode:
