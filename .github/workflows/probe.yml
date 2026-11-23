@@ -1,14 +1,21 @@
-name: Probe bid.cars
+# Проба источников: обычный requests.get с раннера GitHub, без обхода защит
+name: Probe sources
+
 on: workflow_dispatch
+
 jobs:
   probe:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
-        with: { python-version: "3.12" }
-      - run: pip install requests curl_cffi
+        with:
+          python-version: "3.12"
+      - run: pip install requests
       - run: python probe.py
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: html, path: out/ }
+        with:
+          name: probe-out
+          path: out/
