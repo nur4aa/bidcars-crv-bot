@@ -1,4 +1,5 @@
 """Проверки разбора и фильтров без сети: python -m unittest test_bot"""
+import re
 import unittest
 from datetime import datetime, timedelta
 
@@ -51,10 +52,40 @@ class T(unittest.TestCase):
         gas = {**self.lot, "lot": "1", "hybrid": False, "fuel": "Gasoline", "ts": self.lot["ts"] - 3600}
         self.assertEqual([l["lot"] for l in bot.order([gas, self.lot])], ["76187726", "1"])
         now = datetime.fromtimestamp(self.lot["ts"], bot.BISHKEK) - timedelta(hours=5)
-        text = "\n\n".join(bot.build_digest([gas, self.lot], now, now + timedelta(hours=24)))
-        self.assertLess(text.index("ГИБРИДЫ"), text.index("БЕНЗИН"))
-        self.assertIn("https://www.copart.com/lot/76187726", text)
-        self.assertIn("Вторичное повреждение — проверь по ссылке", text)
+        msgs = bot.build_digest([gas, self.lot], now, now + timedelta(hours=24))
+        self.assertEqual(len(msgs), 2)                       # гибриды и бензин — отдельно
+        self.assertIn("Подборка на 24 часа: 2 лота (гибридов 1, бензин 1)", msgs[0])
+        self.assertIn("Гибриды", msgs[0])
+        self.assertTrue(msgs[1].startswith("⛽ <b>Бензин</b> (1)"))
+        self.assertIn("<b>1.</b> 🚙", msgs[0])
+        self.assertIn("<b>2.</b> 🚙", msgs[1])
+        self.assertIn("https://www.copart.com/lot/76187726", msgs[0])
+        self.assertIn("Вторичное повреждение — проверь по ссылке", msgs[0])
+
+    def test_long_digest(self):
+        lots = ([{**self.lot, "lot": str(i)} for i in range(25)]
+                + [{**self.lot, "lot": str(100 + i), "hybrid": False} for i in range(30)])
+        now = datetime.fromtimestamp(self.lot["ts"], bot.BISHKEK) - timedelta(hours=5)
+        msgs = bot.build_digest(lots, now, now + timedelta(hours=24))
+        self.assertGreater(len(msgs), 4)
+        self.assertTrue(all(len(m) <= 4096 for m in msgs))
+        self.assertIn("Подборка на 24 часа: 55 лотов (гибридов 25, бензин 30)", msgs[0])
+        self.assertEqual(sum("Подборка на 24 часа" in m for m in msgs), 1)
+        text = "\n\n".join(msgs)
+        nums = [int(x) for x in re.findall(r"<b>(\d+)\.</b>", text)]
+        self.assertEqual(nums, list(range(1, 56)))            # сквозная нумерация, без потерь
+        for m in msgs:                                        # каждая карточка целиком
+            self.assertEqual(m.count("🚙"), m.count("🔗 https://www.copart.com/lot/"))
+        gas_start = next(i for i, m in enumerate(msgs) if m.startswith("⛽ <b>Бензин</b> (30)"))
+        self.assertFalse(any("Бензин" in m for m in msgs[:gas_start]))
+        self.assertTrue(all("Бензин" in m and "Гибриды" not in m for m in msgs[gas_start:]))
+
+    def test_empty_digest(self):
+        now = datetime.now(bot.BISHKEK)
+        self.assertEqual(bot.build_digest([], now, now), ["Сегодня подходящих лотов нет."])
+        self.assertEqual(bot.plural_lots(1), "1 лот")
+        self.assertEqual(bot.plural_lots(11), "11 лотов")
+        self.assertEqual(bot.plural_lots(22), "22 лота")
 
     def test_reminder_once(self):
         sent = []

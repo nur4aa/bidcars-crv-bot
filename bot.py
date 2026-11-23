@@ -169,22 +169,40 @@ def order(lots):
     return sorted(lots, key=lambda l: (not l["hybrid"], l["ts"] or 0))
 
 
+def plural_lots(n):
+    if n % 10 == 1 and n % 100 != 11:
+        return f"{n} лот"
+    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
+        return f"{n} лота"
+    return f"{n} лотов"
+
+
 def build_digest(lots, start, end):
+    """
+    Готовые сообщения подборки (каждое ≤ 4096 символов, режем только между карточками):
+    шапка в первом сообщении, «Гибриды» и «Бензин» — отдельными сообщениями,
+    нумерация карточек сквозная.
+    """
+    if not lots:
+        return ["Сегодня подходящих лотов нет."]
     hyb = order([l for l in lots if l["hybrid"]])
     gas = order([l for l in lots if not l["hybrid"]])
-    head = (f"🚗 <b>Honda CR-V 2020–2022 AWD</b> — торги {start:%d.%m %H:%M} → {end:%d.%m %H:%M} (GMT+6)\n"
-            f"Белый/серый/серебристый, пробег ≤ {ODOMETER_MAX:,} mi, без FLOOD/HAIL/ALL OVER.\n"
-            f"Найдено: {len(lots)} (гибридов {len(hyb)}, бензин {len(gas)})").replace(",", " ")
-    blocks = [head]
-    if not lots:
-        blocks.append("Подходящих лотов в ближайшие 24 часа нет.")
-    if hyb:
-        blocks.append(f"🔋 <b>ГИБРИДЫ ({len(hyb)})</b>")
-        blocks += [fmt_lot(l) for l in hyb]
-    if gas:
-        blocks.append(f"⛽ <b>БЕНЗИН ({len(gas)})</b>")
-        blocks += [fmt_lot(l) for l in gas]
-    return blocks
+    head = (f"🚗 <b>Подборка на 24 часа: {plural_lots(len(lots))} "
+            f"(гибридов {len(hyb)}, бензин {len(gas)})</b>\n"
+            f"Honda CR-V 2020–2022 AWD · торги {start:%d.%m %H:%M} → {end:%d.%m %H:%M} (GMT+6)")
+    messages, n = [], 0
+    for title, group in (("🔋 <b>Гибриды</b>", hyb), ("⛽ <b>Бензин</b>", gas)):
+        if not group:
+            continue
+        cards = []
+        for l in group:
+            n += 1
+            cards.append(f"<b>{n}.</b> " + fmt_lot(l))
+        first = [head] if not messages else []
+        parts = chunks(first + [f"{title} ({len(group)})"] + cards)
+        parts = [parts[0]] + [f"{title} — продолжение\n\n{p}" for p in parts[1:]]
+        messages += parts
+    return messages
 
 
 def chunks(blocks, limit=3800):
@@ -232,7 +250,7 @@ def save_state(state):
 def run_digest(state, now):
     end = now + timedelta(hours=24)
     picked = [l for l in fetch_lots() if passes(l) and in_window(l, now, end)]
-    for msg in chunks(build_digest(picked, now, end)):
+    for msg in build_digest(picked, now, end):
         send(msg)
     state["digest_date"] = now.date().isoformat()
     state["fetched_at"] = int(now.timestamp())
