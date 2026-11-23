@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python probe.py
+      - run: python probe_lot.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
