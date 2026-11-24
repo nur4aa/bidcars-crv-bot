@@ -95,10 +95,34 @@ class T(unittest.TestCase):
         bot.run_reminders(state, now)
         bot.run_reminders(state, now + timedelta(minutes=30))
         self.assertEqual(len(sent), 1)
-        self.assertIn("Через час торги", sent[0])
+        self.assertTrue(sent[0].startswith("⏰ <b>Торги через 45 мин</b>\nСтавки до 20:30\n\n"))
         far = {"lots": {self.lot["lot"]: self.lot}}
         bot.run_reminders(far, now - timedelta(hours=2))
         self.assertEqual(len(sent), 1)
+
+    def test_reminder_prebid_closed(self):
+        now = datetime.fromtimestamp(self.lot["ts"] - 18 * 60, bot.BISHKEK)
+        self.assertTrue(bot.reminder_text(self.lot, now).startswith(
+            "⏰ <b>Торги через 18 мин</b>\nПредварительные ставки закрыты, только live-торги\n\n"))
+
+    def test_canada(self):
+        ca = {**self.lot, "location": "ON - TORONTO"}
+        self.assertTrue(bot.is_canada(ca))
+        self.assertFalse(bot.is_canada(self.lot))          # FL - MIAMI NORTH
+        self.assertTrue(bot.passes(ca))                    # не исключаем
+        text = bot.fmt_lot(ca)
+        self.assertIn("🚙 🇨🇦 <b>", text)
+        self.assertIn("📍 ON - TORONTO · 🇨🇦 Copart Canada", text)
+        self.assertNotIn("🇨🇦", bot.fmt_lot(self.lot))
+
+    def test_digest_due(self):
+        at = lambda d, h, m=7: datetime(2026, 11, d, h, m, tzinfo=bot.BISHKEK)
+        self.assertFalse(bot.digest_due({}, at(24, 21)))
+        self.assertTrue(bot.digest_due({"digest_date": "2026-11-23"}, at(24, 22)))
+        self.assertFalse(bot.digest_due({"digest_date": "2026-11-24"}, at(24, 23)))
+        self.assertTrue(bot.digest_due({"digest_date": "2026-11-23"}, at(25, 0, 40)))  # cron опоздал
+        self.assertFalse(bot.digest_due({"digest_date": "2026-11-24"}, at(25, 1)))
+        self.assertFalse(bot.digest_due({"digest_date": "2026-11-23"}, at(25, 3)))
 
     def test_chunks(self):
         parts = bot.chunks(["x" * 1500] * 6)

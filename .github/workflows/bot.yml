@@ -1,11 +1,12 @@
-# «Будильник»: GitHub запускает бота каждые 30 минут.
+# «Будильник»: GitHub запускает бота каждые 15 минут, в :07/:22/:37/:52 — не в :00/:30,
+# где у GitHub пик нагрузки и запуски по cron чаще опаздывают или теряются.
 # Подборка — один раз в день в 22:00 по Бишкеку (единственный проход по сайту),
 # остальные запуски только проверяют напоминания по state.json (без запросов к сайту).
 name: CR-V bot
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # каждые 30 минут (UTC); подборка — когда в Бишкеке ≥ 22:00
+    - cron: "7,22,37,52 * * * *"   # каждые 15 минут (UTC); подборка — когда в Бишкеке ≥ 22:00
   workflow_dispatch:
     inputs:
       mode:
@@ -56,5 +57,7 @@ jobs:
           git config user.name "crv-bot"
           git config user.email "crv-bot@users.noreply.github.com"
           git add state.json
-          git diff --cached --quiet || git commit -m "state $(date -u +%FT%H:%MZ)"
+          git diff --cached --quiet && exit 0
+          git commit -m "state $(date -u +%FT%H:%MZ)"
+          git pull --rebase -X theirs origin main   # если пока бот работал, в main что-то запушили
           git push

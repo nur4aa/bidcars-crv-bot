@@ -11,7 +11,9 @@ CR-V bot: подборка лотов Copart (Honda CR-V 2020–2022) из abett
                      основное повреждение не FLOOD/WATER, HAIL, ALL OVER
   4. подборка      — лоты с торгами в ближайшие 24 часа: гибриды отдельно, бензин отдельно
   5. напоминания   — каждые 30 минут, БЕЗ запросов к сайту: по времени из state.json,
-                     если до старта ≤ 60 минут — «⏰ Через час торги» (один раз на лот)
+                     если до старта ≤ 60 минут — «⏰ Торги через N мин» + «Ставки до HH:MM»
+                     (старт − 30 мин, предварительные ставки Copart), один раз на лот
+  Лоты Copart Canada (локация «ON - …», «BC - …» и т.п.) не исключаются, помечаются 🇨🇦.
   6. state.json    — лоты подборки и отправленные напоминания (коммитится из Actions)
 """
 
@@ -43,6 +45,8 @@ DRY_RUN = os.getenv("DRY_RUN", "").lower() == "true"  # печатать вме�
 
 DIGEST_HOUR = 22                 # подборка в 22:00 по Бишкеку
 REMIND_BEFORE = timedelta(minutes=60)
+PREBID_CLOSE = timedelta(minutes=30)   # предварительные ставки закрываются за 30 мин до старта
+CANADA = {"AB", "BC", "MB", "NB", "NL", "NS", "NT", "NU", "ON", "PE", "QC", "SK", "YT"}
 MAX_PAGES = 20                   # предохранитель; сейчас страниц 12
 PAGE_SIZE = 24
 ODOMETER_MAX = int(os.getenv("ODOMETER_MAX", "100000"))   # мили
@@ -141,6 +145,11 @@ def in_window(l, start, end):
 # ─────────────────────────── 4. сообщения ───────────────────────────
 
 
+def is_canada(l):
+    """Copart Canada: локация вида «ON - TORONTO» (код провинции)."""
+    return l.get("location", "").split(" - ")[0].strip().upper() in CANADA
+
+
 def fmt_time(ts):
     return datetime.fromtimestamp(ts, BISHKEK).strftime("%d.%m %H:%M")
 
@@ -150,8 +159,9 @@ def fmt_lot(l, bid_note="Ставка"):
     odo = f"{l['odometer']:,} mi ({km:,} км)".replace(",", " ") if km else "—"
     bid = f"${l['bid']:,}".replace(",", " ") if l["bid"] is not None else "—"
     e = escape
+    ca = is_canada(l)
     return "\n".join([
-        f"🚙 <b>{e(l['title'])}</b> · Copart #{l['lot']}",
+        f"🚙 {'🇨🇦 ' if ca else ''}<b>{e(l['title'])}</b> · Copart #{l['lot']}",
         f"🎨 {e(l['color'])} · ⛽ {e(l['fuel'])} · {e(l['drive'])}",
         f"📏 Пробег: {odo}",
         f"💥 Основное повреждение: {e(l['damage'])}",
@@ -159,7 +169,7 @@ def fmt_lot(l, bid_note="Ставка"):
         f"📄 Документ: {e(l['doc'])}",
         f"💵 {bid_note}: {bid} · {e(l['status'])}",
         f"🕒 Торги: {fmt_time(l['ts'])} (GMT+6)",
-        f"📍 {e(l['location'])} · Copart",
+        f"📍 {e(l['location'])} · {'🇨🇦 Copart Canada' if ca else 'Copart'}",
         f"🔗 https://www.copart.com/lot/{l['lot']}",
     ])
 
@@ -252,7 +262,7 @@ def run_digest(state, now):
     picked = [l for l in fetch_lots() if passes(l) and in_window(l, now, end)]
     for msg in build_digest(picked, now, end):
         send(msg)
-    state["digest_date"] = now.date().isoformat()
+    state["digest_date"] = digest_day(now)
     state["fetched_at"] = int(now.timestamp())
     state.setdefault("lots", {}).update({l["lot"]: l for l in picked})
     print(f"подборка: {len(picked)} лотов")
@@ -265,6 +275,14 @@ def run_test(now):
          + "\n\n".join(fmt_lot(l) for l in sample) if sample else "🧪 Тест: подходящих лотов нет")
 
 
+def reminder_text(l, now, note="Ставка"):
+    close = l["ts"] - PREBID_CLOSE.total_seconds()
+    left = int((l["ts"] - now.timestamp()) // 60)
+    bids = (f"Ставки до {datetime.fromtimestamp(close, BISHKEK):%H:%M}" if now.timestamp() < close
+            else "Предварительные ставки закрыты, только live-торги")
+    return f"⏰ <b>Торги через {left} мин</b>\n{bids}\n\n" + fmt_lot(l, note)
+
+
 def run_reminders(state, now):
     """Без запросов к сайту: время и ставка — из state.json (проход 22:00)."""
     reminded = state.setdefault("reminded", {})
@@ -274,7 +292,7 @@ def run_reminders(state, now):
         key = f"{lot}@{l['ts']}"
         left = l["ts"] - now.timestamp()
         if 0 < left <= REMIND_BEFORE.total_seconds() and key not in reminded:
-            send(f"⏰ <b>Через час торги</b> (через {int(left // 60)} мин)\n\n" + fmt_lot(l, note))
+            send(reminder_text(l, now, note))
             reminded[key] = int(now.timestamp())
             print("напоминание:", key)
 
@@ -285,6 +303,17 @@ def cleanup(state, now):
     state["reminded"] = {k: v for k, v in state.get("reminded", {}).items() if v > t - 3 * 86400}
 
 
+def digest_day(now):
+    """«День подборки»: с 22:00 — сегодня; до 02:00 (опоздавший cron) — ещё вчера."""
+    return (now.date() if now.hour >= DIGEST_HOUR else (now - timedelta(hours=3)).date()).isoformat()
+
+
+def digest_due(state, now):
+    if not (now.hour >= DIGEST_HOUR or now.hour < 2):
+        return False
+    return state.get("digest_date") != digest_day(now)
+
+
 def main():
     now = datetime.now(BISHKEK)
     print("сейчас (Бишкек):", now.strftime("%d.%m %H:%M"), "режим:", MODE)
@@ -292,8 +321,7 @@ def main():
         run_test(now)
         return
     state = load_state()
-    due = now.hour >= DIGEST_HOUR and state.get("digest_date") != now.date().isoformat()
-    if MODE == "digest" or due:
+    if MODE == "digest" or digest_due(state, now):
         run_digest(state, now)
     run_reminders(state, now)
     cleanup(state, now)
