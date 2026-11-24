@@ -32,36 +32,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1795532400
   },
-  "64792206": {
-   "bid": 5100,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "IN - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "IN - DYER",
-   "lot": "64792206",
-   "odometer": 63249,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1795456800
-  },
-  "70100176": {
-   "bid": 3700,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "CA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CA - SAN BERNARDINO",
-   "lot": "70100176",
-   "odometer": 87224,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1795464000
-  },
   "70860946": {
    "bid": 325,
    "color": "White",
@@ -76,21 +46,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1795532400
-  },
-  "71399486": {
-   "bid": 8600,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "MO - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "MO - SPRINGFIELD",
-   "lot": "71399486",
-   "odometer": 76537,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1795456800
   },
   "73271136": {
    "bid": 0,
@@ -136,21 +91,6 @@
    "status": "Pure Sale",
    "title": "2022 Honda CR-V",
    "ts": 1795532400
-  },
-  "76573376": {
-   "bid": 9000,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "WA - Bill of Sale",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "WA - NORTH SEATTLE",
-   "lot": "76573376",
-   "odometer": 58070,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1795464000
   }
  },
  "reminded": {
