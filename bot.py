@@ -228,15 +228,41 @@ def chunks(blocks, limit=3800):
     return out
 
 
+TG_ATTEMPTS = 3          # сколько раз пробуем отправить одно сообщение
+TG_BACKOFF = (3, 10)     # пауза (сек) перед 2-й и 3-й попыткой
+
+
 def send(text):
     if DRY_RUN:
         print("----- [DRY RUN] -----\n" + text)
         return
     if not TOKEN or not CHAT_ID:
         sys.exit("Нет TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID")
-    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", timeout=30, json={
-        "chat_id": CHAT_ID, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True})
-    if not r.ok:
+    body = {"chat_id": CHAT_ID, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+    # Повторы: обрыв связи, таймаут, 429 и 5xx — пробуем ещё раз (до 3 попыток).
+    # 4xx (кроме 429) — ошибка в самом запросе, повтор не поможет.
+    for attempt in range(1, TG_ATTEMPTS + 1):
+        last = attempt == TG_ATTEMPTS
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", timeout=30, json=body)
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if last:
+                sys.exit(f"Telegram: {type(e).__name__} после {TG_ATTEMPTS} попыток")
+            print(f"Telegram: {type(e).__name__}, попытка {attempt}/{TG_ATTEMPTS}, повторяю…")
+            time.sleep(TG_BACKOFF[attempt - 1])
+            continue
+        if r.ok:
+            break
+        if (r.status_code == 429 or r.status_code >= 500) and not last:
+            wait = TG_BACKOFF[attempt - 1]
+            if r.status_code == 429:  # Telegram сам говорит, сколько ждать
+                try:
+                    wait = max(wait, int(r.json()["parameters"]["retry_after"]))
+                except (ValueError, KeyError, TypeError):
+                    pass
+            print(f"Telegram: {r.status_code}, попытка {attempt}/{TG_ATTEMPTS}, жду {wait} с…")
+            time.sleep(wait)
+            continue
         sys.exit(f"Telegram: {r.status_code} {r.text[:300]}")
     time.sleep(1)
 
