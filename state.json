@@ -2,51 +2,6 @@
  "digest_date": "2026-11-23",
  "fetched_at": 1795455690,
  "lots": {
-  "64161916": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "ID - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "64161916",
-   "odometer": 26159,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1795532400
-  },
-  "70860946": {
-   "bid": 325,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "IL - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - DETROIT",
-   "lot": "70860946",
-   "odometer": 41717,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1795532400
-  },
-  "73271136": {
-   "bid": 0,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "CT - Non-repairable",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CT - HARTFORD",
-   "lot": "73271136",
-   "odometer": 69815,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1795532400
-  },
   "73847186": {
    "bid": 200,
    "color": "White",
@@ -61,21 +16,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1795539600
-  },
-  "76187726": {
-   "bid": 7000,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "MD - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MD - BALTIMORE EAST",
-   "lot": "76187726",
-   "odometer": 34136,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1795532400
   }
  },
  "reminded": {
