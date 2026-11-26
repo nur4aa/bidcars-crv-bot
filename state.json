@@ -151,21 +151,6 @@
    "status": "Pure Sale",
    "title": "2020 Honda CR-V",
    "ts": 1795791600
-  },
-  "78191206": {
-   "bid": 4500,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "NM - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NM - ALBUQUERQUE",
-   "lot": "78191206",
-   "odometer": 25616,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1795633200
   }
  },
  "reminded": {
