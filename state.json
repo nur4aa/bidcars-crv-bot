@@ -32,36 +32,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1795658400
   },
-  "68823506": {
-   "bid": 7800,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "IL - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "IL - CHICAGO SOUTH",
-   "lot": "68823506",
-   "odometer": 57430,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1795629600
-  },
-  "70111066": {
-   "bid": 5800,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "IA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "IA - CEDAR RAPIDS",
-   "lot": "70111066",
-   "odometer": 49313,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1795629600
-  },
   "71228576": {
    "bid": 125,
    "color": "Gray",
