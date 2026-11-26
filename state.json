@@ -47,21 +47,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1795791600
   },
-  "71636266": {
-   "bid": 475,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "OR - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "OR - PORTLAND NORTH",
-   "lot": "71636266",
-   "odometer": 56836,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1795636800
-  },
   "71754136": {
    "bid": 550,
    "color": "Gray",
@@ -92,21 +77,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1795791600
   },
-  "72252486": {
-   "bid": 125,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "OR - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "OR - PORTLAND NORTH",
-   "lot": "72252486",
-   "odometer": 61494,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1795636800
-  },
   "74556956": {
    "bid": 0,
    "color": "Gray",
@@ -121,21 +91,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1795791600
-  },
-  "75284616": {
-   "bid": 6800,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "WA - Bill of Sale",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "WA - SPOKANE",
-   "lot": "75284616",
-   "odometer": 73380,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1795636800
   },
   "75825096": {
    "bid": 0,
