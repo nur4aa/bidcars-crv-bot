@@ -16,21 +16,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1795809600
-  },
-  "76983036": {
-   "bid": 3050,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "CO - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CO - DENVER",
-   "lot": "76983036",
-   "odometer": 65035,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1795806000
   }
  },
  "reminded": {
