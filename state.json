@@ -2,21 +2,6 @@
  "digest_date": "2026-11-28",
  "fetched_at": 1795881633,
  "lots": {
-  "71254066": {
-   "bid": 2250,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "TX - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "TX - SAN ANTONIO",
-   "lot": "71254066",
-   "odometer": 76597,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1795802400
-  },
   "72562486": {
    "bid": 3600,
    "color": "White",
