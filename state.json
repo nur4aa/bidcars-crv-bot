@@ -122,36 +122,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1796137200
   },
-  "74135296": {
-   "bid": 650,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "CA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CA - CRASHEDTOYS SACRAMENTO",
-   "lot": "74135296",
-   "odometer": 50247,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1796068800
-  },
-  "74756886": {
-   "bid": 975,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "CA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CA - SUN VALLEY",
-   "lot": "74756886",
-   "odometer": 58649,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1796068800
-  },
   "74960526": {
    "bid": 5900,
    "color": "Gray",
@@ -196,21 +166,6 @@
    "status": "On Minimum Bid",
    "title": "2022 Honda CR-V",
    "ts": 1796148000
-  },
-  "75652246": {
-   "bid": 5200,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "WA - Bill of Sale",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "WA - NORTH SEATTLE",
-   "lot": "75652246",
-   "odometer": 22233,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796068800
   },
   "75671836": {
    "bid": 6200,
