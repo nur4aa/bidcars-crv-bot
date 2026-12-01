@@ -17,36 +17,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1796176800
   },
-  "63714786": {
-   "bid": 4800,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "UT - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "UT - OGDEN",
-   "lot": "63714786",
-   "odometer": 22054,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1796065200
-  },
-  "66811316": {
-   "bid": 7300,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "CO - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CO - DENVER SOUTH",
-   "lot": "66811316",
-   "odometer": 87362,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796065200
-  },
   "68422166": {
    "bid": 250,
    "color": "Gray",
@@ -91,21 +61,6 @@
    "status": "On Minimum Bid",
    "title": "2022 Honda CR-V",
    "ts": 1796148000
-  },
-  "70261746": {
-   "bid": 5200,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "CO - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CO - DENVER SOUTH",
-   "lot": "70261746",
-   "odometer": 76470,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796065200
   },
   "70319596": {
    "bid": 250,
