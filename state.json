@@ -32,21 +32,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1796065200
   },
-  "64792206": {
-   "bid": 6600,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "IN - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "IN - DYER",
-   "lot": "64792206",
-   "odometer": 63249,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1796061600
-  },
   "66811316": {
    "bid": 7300,
    "color": "Silver",
@@ -107,21 +92,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1796148000
   },
-  "69542146": {
-   "bid": 6200,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "MN - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "WI - MILWAUKEE SOUTH",
-   "lot": "69542146",
-   "odometer": 81313,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1796061600
-  },
   "70261746": {
    "bid": 5200,
    "color": "Gray",
@@ -151,21 +121,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1796148000
-  },
-  "71418306": {
-   "bid": 6400,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "IN - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "IN - DYER",
-   "lot": "71418306",
-   "odometer": 26943,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1796061600
   },
   "72332466": {
    "bid": 5400,
