@@ -17,21 +17,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1796176800
   },
-  "68422166": {
-   "bid": 250,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "MD - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "DE - SEAFORD",
-   "lot": "68422166",
-   "odometer": 45571,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1796137200
-  },
   "68495676": {
    "bid": 500,
    "color": "White",
@@ -92,36 +77,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1796148000
   },
-  "73271136": {
-   "bid": 475,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "CT - Non-repairable",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CT - HARTFORD",
-   "lot": "73271136",
-   "odometer": 69815,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1796137200
-  },
-  "73538456": {
-   "bid": 0,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "GA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "GA - AUGUSTA",
-   "lot": "73538456",
-   "odometer": 87031,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1796137200
-  },
   "74960526": {
    "bid": 5900,
    "color": "Gray",
@@ -181,21 +136,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1796148000
-  },
-  "76614826": {
-   "bid": 850,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "FL - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "FL - PUNTA GORDA",
-   "lot": "76614826",
-   "odometer": 34470,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796137200
   },
   "77969066": {
    "bid": 3150,
