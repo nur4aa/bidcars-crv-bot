@@ -47,36 +47,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1796223600
   },
-  "68971986": {
-   "bid": 250,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "MN - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "MN - MINNEAPOLIS NORTH",
-   "lot": "68971986",
-   "odometer": 25016,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1796148000
-  },
-  "70319596": {
-   "bid": 250,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "MN - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MN - MINNEAPOLIS NORTH",
-   "lot": "70319596",
-   "odometer": 62391,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1796148000
-  },
   "70348116": {
    "bid": 0,
    "color": "White",
@@ -106,21 +76,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1796241600
-  },
-  "72332466": {
-   "bid": 5400,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "IL - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "IL - CHICAGO NORTH",
-   "lot": "72332466",
-   "odometer": 60694,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1796148000
   },
   "72891086": {
    "bid": 100,
@@ -167,36 +122,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1796310000
   },
-  "74960526": {
-   "bid": 5900,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "IL - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "IL - CHICAGO NORTH",
-   "lot": "74960526",
-   "odometer": 56433,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1796148000
-  },
-  "75167046": {
-   "bid": 4250,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "WI - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "MN - MINNEAPOLIS NORTH",
-   "lot": "75167046",
-   "odometer": 93874,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1796148000
-  },
   "75526516": {
    "bid": 200,
    "color": "White",
@@ -211,21 +136,6 @@
    "status": "Pure Sale",
    "title": "2022 Honda CR-V",
    "ts": 1796310000
-  },
-  "75671836": {
-   "bid": 6200,
-   "color": "Gray",
-   "damage": "REAR END",
-   "doc": "IL - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "IL - CHICAGO NORTH",
-   "lot": "75671836",
-   "odometer": 53911,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1796148000
   },
   "75676536": {
    "bid": 225,
