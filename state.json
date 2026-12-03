@@ -2,21 +2,6 @@
  "digest_date": "2026-12-02",
  "fetched_at": 1796227234,
  "lots": {
-  "48842326": {
-   "bid": 5700,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "AZ - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "48842326",
-   "odometer": 38455,
-   "status": "On Approval",
-   "title": "2020 Honda CR-V",
-   "ts": 1796176800
-  },
   "64792206": {
    "bid": 6800,
    "color": "White",
