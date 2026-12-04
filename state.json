@@ -1,6 +1,6 @@
 {
- "digest_date": "2026-12-03",
- "fetched_at": 1796313639,
+ "digest_date": "2026-12-04",
+ "fetched_at": 1796400037,
  "lots": {
   "58589456": {
    "bid": 450,
@@ -47,6 +47,21 @@
    "title": "2022 Honda CR-V",
    "ts": 1796328000
   },
+  "72562486": {
+   "bid": 4100,
+   "color": "White",
+   "damage": "FRONT END",
+   "doc": "CA - Salvage Title",
+   "drive": "All Wheel Drive",
+   "fuel": "Gasoline",
+   "hybrid": false,
+   "location": "CA - REDDING",
+   "lot": "72562486",
+   "odometer": 73363,
+   "status": "On Minimum Bid",
+   "title": "2020 Honda CR-V",
+   "ts": 1796414400
+  },
   "73126466": {
    "bid": 6200,
    "color": "White",
@@ -61,6 +76,21 @@
    "status": "Pure Sale",
    "title": "2022 Honda CR-V",
    "ts": 1796396400
+  },
+  "73306046": {
+   "bid": 6400,
+   "color": "White",
+   "damage": "FRONT END",
+   "doc": "CA - Salvage Title",
+   "drive": "All Wheel Drive",
+   "fuel": "Electric And Gas Hybrid",
+   "hybrid": true,
+   "location": "CA - SAN DIEGO",
+   "lot": "73306046",
+   "odometer": 52953,
+   "status": "On Minimum Bid",
+   "title": "2020 Honda CR-V",
+   "ts": 1796414400
   },
   "75405856": {
    "bid": 375,
@@ -121,6 +151,21 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1796396400
+  },
+  "77702056": {
+   "bid": 3850,
+   "color": "Gray",
+   "damage": "FRONT END",
+   "doc": "TX - Salvage Title",
+   "drive": "All Wheel Drive",
+   "fuel": "Gasoline",
+   "hybrid": false,
+   "location": "TX - HOUSTON",
+   "lot": "77702056",
+   "odometer": 75072,
+   "status": "On Minimum Bid",
+   "title": "2020 Honda CR-V",
+   "ts": 1796407200
   },
   "77775966": {
    "bid": 0,
@@ -185,7 +230,6 @@
   "73126466@1796396400": 1796392833,
   "73132356@1796310000": 1796306436,
   "74960526@1796148000": 1796144439,
-  "75031466@1796144400": 1796140835,
   "75167046@1796148000": 1796144439,
   "75405856@1796396400": 1796392833,
   "75526516@1796310000": 1796306436,
