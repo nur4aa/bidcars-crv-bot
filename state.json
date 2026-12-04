@@ -17,21 +17,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1796396400
   },
-  "70348116": {
-   "bid": 0,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "NY - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "70348116",
-   "odometer": 85580,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796310000
-  },
   "70824176": {
    "bid": 150,
    "color": "Silver",
@@ -62,36 +47,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1796328000
   },
-  "72891086": {
-   "bid": 100,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "ME - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "ME - LYMAN",
-   "lot": "72891086",
-   "odometer": 47056,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1796310000
-  },
-  "72894496": {
-   "bid": 225,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "NC - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NC - CONCORD",
-   "lot": "72894496",
-   "odometer": 43498,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796310000
-  },
   "73126466": {
    "bid": 6200,
    "color": "White",
@@ -107,21 +62,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1796396400
   },
-  "73132356": {
-   "bid": 3600,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "MI - Clean Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "73132356",
-   "odometer": 49021,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1796310000
-  },
   "75405856": {
    "bid": 375,
    "color": "White",
@@ -136,21 +76,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1796396400
-  },
-  "75526516": {
-   "bid": 200,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "MI - Non-repairable",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "75526516",
-   "odometer": 85066,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796310000
   },
   "76398646": {
    "bid": 5000,
@@ -181,21 +106,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1796396400
-  },
-  "77543446": {
-   "bid": 200,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "PA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "PA - YORK HAVEN",
-   "lot": "77543446",
-   "odometer": 62221,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1796310000
   },
   "77647076": {
    "bid": 450,
