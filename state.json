@@ -1,38 +1,7 @@
 {
  "digest_date": "2026-12-05",
  "fetched_at": 1796486429,
- "lots": {
-  "72562486": {
-   "bid": 4100,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "CA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CA - REDDING",
-   "lot": "72562486",
-   "odometer": 73363,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1796414400
-  },
-  "73306046": {
-   "bid": 6400,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "CA - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CA - SAN DIEGO",
-   "lot": "73306046",
-   "odometer": 52953,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1796414400
-  }
- },
+ "lots": {},
  "reminded": {
   "58589456@1796396400": 1796392833,
   "64792206@1796263200": 1796259635,
