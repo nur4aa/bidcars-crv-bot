@@ -32,21 +32,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1796666400
   },
-  "68777056": {
-   "bid": 7700,
-   "color": "White",
-   "damage": "VANDALISM",
-   "doc": "NY - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "68777056",
-   "odometer": 20307,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1796655600
-  },
   "69972616": {
    "bid": 2100,
    "color": "White",
@@ -91,36 +76,6 @@
    "status": "Pure Sale",
    "title": "2020 Honda CR-V",
    "ts": 1796742000
-  },
-  "76009356": {
-   "bid": 200,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "VT - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "VT - RUTLAND",
-   "lot": "76009356",
-   "odometer": 65801,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1796655600
-  },
-  "76729956": {
-   "bid": 200,
-   "color": "Gray",
-   "damage": "REAR END",
-   "doc": "NY - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - ALBANY",
-   "lot": "76729956",
-   "odometer": 72838,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1796655600
   },
   "77222286": {
    "bid": 5400,
@@ -181,21 +136,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1796666400
-  },
-  "79050396": {
-   "bid": 200,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "NY - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - ALBANY",
-   "lot": "79050396",
-   "odometer": 96795,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1796655600
   },
   "79702486": {
    "bid": 0,
