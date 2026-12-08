@@ -47,21 +47,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1796828400
   },
-  "69972616": {
-   "bid": 2100,
-   "color": "White",
-   "damage": "ROLLOVER",
-   "doc": "CO - Salvage Title",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CO - DENVER SOUTH",
-   "lot": "69972616",
-   "odometer": 65869,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1796670000
-  },
   "71400226": {
    "bid": 7200,
    "color": "White",
@@ -292,6 +277,7 @@
   "78547056@1796742000": 1796738438,
   "78901346@1796666400": 1796662839,
   "79050396@1796655600": 1796652034,
+  "79421426@1796760000": 1796756433,
   "79702486@1796742000": 1796738438
  }
 }
