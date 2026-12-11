@@ -1,6 +1,6 @@
 {
- "digest_date": "2026-12-10",
- "fetched_at": 1796918435,
+ "digest_date": "2026-12-11",
+ "fetched_at": 1797004840,
  "lots": {
   "70663096": {
    "bid": 2100,
@@ -16,6 +16,21 @@
    "status": "Pure Sale",
    "title": "2020 Honda CR-V",
    "ts": 1796925600
+  },
+  "71401336": {
+   "bid": 4850,
+   "color": "Gray",
+   "damage": "SIDE",
+   "doc": "",
+   "drive": "All Wheel Drive",
+   "fuel": "Gasoline",
+   "hybrid": false,
+   "location": "TX - EL PASO",
+   "lot": "71401336",
+   "odometer": 79986,
+   "status": "Pure Sale",
+   "title": "2021 Honda CR-V",
+   "ts": 1797015600
   },
   "71548406": {
    "bid": 4150,
@@ -91,6 +106,21 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1797001200
+  },
+  "76820776": {
+   "bid": 1550,
+   "color": "Silver",
+   "damage": "FRONT END",
+   "doc": "",
+   "drive": "All Wheel Drive",
+   "fuel": "Electric And Gas Hybrid",
+   "hybrid": true,
+   "location": "CA - VALLEJO",
+   "lot": "76820776",
+   "odometer": 93488,
+   "status": "On Minimum Bid",
+   "title": "2020 Honda CR-V",
+   "ts": 1797019200
   },
   "77524316": {
    "bid": 225,
