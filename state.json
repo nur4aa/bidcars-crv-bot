@@ -2,21 +2,6 @@
  "digest_date": "2026-12-11",
  "fetched_at": 1797004840,
  "lots": {
-  "70663096": {
-   "bid": 2100,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "TX - NORTH AUSTIN",
-   "lot": "70663096",
-   "odometer": 50049,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1796925600
-  },
   "71401336": {
    "bid": 4850,
    "color": "Gray",
@@ -76,21 +61,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1797001200
-  },
-  "72535066": {
-   "bid": 11000,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "TX - DALLAS",
-   "lot": "72535066",
-   "odometer": 46706,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1796925600
   },
   "74576706": {
    "bid": 0,
@@ -157,6 +127,7 @@
   "48842326@1796914800": 1796911241,
   "69954346@1796828400": 1796824840,
   "70663096@1796925600": 1796922034,
+  "71401336@1797015600": 1797012031,
   "71548406@1796929200": 1796925633,
   "72003056@1796990400": 1796986835,
   "72252486@1796846400": 1796842834,
