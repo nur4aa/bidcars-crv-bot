@@ -2,21 +2,6 @@
  "digest_date": "2026-12-10",
  "fetched_at": 1796918435,
  "lots": {
-  "48842326": {
-   "bid": 0,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "48842326",
-   "odometer": 38455,
-   "status": "On Approval",
-   "title": "2020 Honda CR-V",
-   "ts": 1796914800
-  },
   "70663096": {
    "bid": 2100,
    "color": "Gray",
@@ -107,21 +92,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1797001200
   },
-  "77261626": {
-   "bid": 150,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "PA - PITTSBURGH NORTH",
-   "lot": "77261626",
-   "odometer": 72069,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1796914800
-  },
   "77524316": {
    "bid": 225,
    "color": "White",
@@ -151,21 +121,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1796954400
-  },
-  "78980786": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "78980786",
-   "odometer": 60868,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1796914800
   }
  },
  "reminded": {
