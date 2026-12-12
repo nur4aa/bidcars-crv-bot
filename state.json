@@ -2,21 +2,6 @@
  "digest_date": "2026-12-12",
  "fetched_at": 1797091232,
  "lots": {
-  "71401336": {
-   "bid": 4850,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "TX - EL PASO",
-   "lot": "71401336",
-   "odometer": 79986,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797015600
-  },
   "76820776": {
    "bid": 1550,
    "color": "Silver",
