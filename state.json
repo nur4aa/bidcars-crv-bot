@@ -1,23 +1,7 @@
 {
  "digest_date": "2026-12-12",
  "fetched_at": 1797091232,
- "lots": {
-  "76820776": {
-   "bid": 1550,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CA - VALLEJO",
-   "lot": "76820776",
-   "odometer": 93488,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1797019200
-  }
- },
+ "lots": {},
  "reminded": {
   "48842326@1796914800": 1796911241,
   "70663096@1796925600": 1796922034,
