@@ -92,21 +92,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1797346800
   },
-  "75449316": {
-   "bid": 275,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "OH - CLEVELAND WEST",
-   "lot": "75449316",
-   "odometer": 19939,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797260400
-  },
   "75831116": {
    "bid": 0,
    "color": "Silver",
@@ -136,21 +121,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1797278400
-  },
-  "76444536": {
-   "bid": 325,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MD - BALTIMORE",
-   "lot": "76444536",
-   "odometer": 89163,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797260400
   },
   "76525696": {
    "bid": 325,
@@ -182,21 +152,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1797346800
   },
-  "77223746": {
-   "bid": 9600,
-   "color": "Gray",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "PA - YORK HAVEN",
-   "lot": "77223746",
-   "odometer": 42389,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1797260400
-  },
   "78547056": {
    "bid": 5000,
    "color": "Gray",
@@ -211,36 +166,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1797346800
-  },
-  "79102796": {
-   "bid": 150,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - LONG ISLAND",
-   "lot": "79102796",
-   "odometer": 63702,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797260400
-  },
-  "79196396": {
-   "bid": 1750,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MD - BALTIMORE",
-   "lot": "79196396",
-   "odometer": 63020,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797260400
   },
   "86003205": {
    "bid": 4150,
