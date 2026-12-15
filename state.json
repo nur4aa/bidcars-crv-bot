@@ -92,21 +92,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1797433200
   },
-  "74135296": {
-   "bid": 3700,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CA - CRASHEDTOYS SACRAMENTO",
-   "lot": "74135296",
-   "odometer": 50247,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1797278400
-  },
   "74786296": {
    "bid": 4550,
    "color": "Gray",
@@ -151,21 +136,6 @@
    "status": "Pure Sale",
    "title": "2022 Honda CR-V",
    "ts": 1797346800
-  },
-  "75992206": {
-   "bid": 950,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CA - CRASHEDTOYS SACRAMENTO",
-   "lot": "75992206",
-   "odometer": 77993,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797278400
   },
   "76525696": {
    "bid": 325,
