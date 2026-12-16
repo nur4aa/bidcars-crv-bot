@@ -17,21 +17,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1797433200
   },
-  "66615126": {
-   "bid": 375,
-   "color": "Silver",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NJ - SOMERVILLE",
-   "lot": "66615126",
-   "odometer": 56929,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797346800
-  },
   "73076656": {
    "bid": 7100,
    "color": "White",
@@ -46,21 +31,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1797357600
-  },
-  "73126466": {
-   "bid": 5100,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "PA - PHILADELPHIA",
-   "lot": "73126466",
-   "odometer": 37560,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797346800
   },
   "73610706": {
    "bid": 0,
@@ -77,21 +47,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1797433200
   },
-  "74786296": {
-   "bid": 4550,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "PA - PHILADELPHIA",
-   "lot": "74786296",
-   "odometer": 63196,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797346800
-  },
   "75105516": {
    "bid": 0,
    "color": "Gray",
@@ -106,51 +61,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1797433200
-  },
-  "75831116": {
-   "bid": 0,
-   "color": "Silver",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NJ - SOMERVILLE",
-   "lot": "75831116",
-   "odometer": 54130,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797346800
-  },
-  "76525696": {
-   "bid": 325,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "MI - DETROIT",
-   "lot": "76525696",
-   "odometer": 92219,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797346800
-  },
-  "77222296": {
-   "bid": 175,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "TN - KNOXVILLE",
-   "lot": "77222296",
-   "odometer": 66426,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1797346800
   },
   "77485286": {
    "bid": 0,
@@ -181,21 +91,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1797433200
-  },
-  "78547056": {
-   "bid": 5000,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MD - DC - WASHINGTON DC",
-   "lot": "78547056",
-   "odometer": 45957,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1797346800
   },
   "78573506": {
    "bid": 7900,
@@ -271,21 +166,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1797357600
-  },
-  "86003205": {
-   "bid": 4150,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "PA - PHILADELPHIA",
-   "lot": "86003205",
-   "odometer": 46071,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797346800
   }
  },
  "reminded": {
