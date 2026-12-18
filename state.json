@@ -1,6 +1,6 @@
 {
- "digest_date": "2026-12-17",
- "fetched_at": 1797523238,
+ "digest_date": "2026-12-18",
+ "fetched_at": 1797609637,
  "lots": {
   "55578676": {
    "bid": 1100,
@@ -62,6 +62,21 @@
    "title": "2020 Honda CR-V",
    "ts": 1797606000
   },
+  "75658736": {
+   "bid": 5900,
+   "color": "White",
+   "damage": "REAR END",
+   "doc": "",
+   "drive": "All Wheel Drive",
+   "fuel": "Gasoline",
+   "hybrid": false,
+   "location": "WA - PASCO",
+   "lot": "75658736",
+   "odometer": 59965,
+   "status": "Pure Sale",
+   "title": "2020 Honda CR-V",
+   "ts": 1797624000
+  },
   "77434776": {
    "bid": 4550,
    "color": "Gray",
@@ -77,6 +92,21 @@
    "title": "2020 Honda CR-V",
    "ts": 1797530400
   },
+  "78336266": {
+   "bid": 5500,
+   "color": "White",
+   "damage": "FRONT END",
+   "doc": "",
+   "drive": "All Wheel Drive",
+   "fuel": "Gasoline",
+   "hybrid": false,
+   "location": "WA - SPANAWAY",
+   "lot": "78336266",
+   "odometer": 82976,
+   "status": "On Minimum Bid",
+   "title": "2021 Honda CR-V",
+   "ts": 1797624000
+  },
   "78627066": {
    "bid": 2000,
    "color": "Silver",
@@ -91,6 +121,51 @@
    "status": "Pure Sale",
    "title": "2020 Honda CR-V",
    "ts": 1797534000
+  },
+  "78750266": {
+   "bid": 5800,
+   "color": "White",
+   "damage": "FRONT END",
+   "doc": "",
+   "drive": "All Wheel Drive",
+   "fuel": "Gasoline",
+   "hybrid": false,
+   "location": "UT - SALT LAKE CITY",
+   "lot": "78750266",
+   "odometer": 83826,
+   "status": "Pure Sale",
+   "title": "2022 Honda CR-V",
+   "ts": 1797620400
+  },
+  "79374656": {
+   "bid": 3950,
+   "color": "Gray",
+   "damage": "FRONT END",
+   "doc": "",
+   "drive": "All Wheel Drive",
+   "fuel": "Electric And Gas Hybrid",
+   "hybrid": true,
+   "location": "CA - REDDING",
+   "lot": "79374656",
+   "odometer": 77979,
+   "status": "On Minimum Bid",
+   "title": "2021 Honda CR-V",
+   "ts": 1797624000
+  },
+  "79417916": {
+   "bid": 225,
+   "color": "White",
+   "damage": "FRONT END",
+   "doc": "",
+   "drive": "All Wheel Drive",
+   "fuel": "Gasoline",
+   "hybrid": false,
+   "location": "UT - SALT LAKE CITY",
+   "lot": "79417916",
+   "odometer": 90697,
+   "status": "Pure Sale",
+   "title": "2020 Honda CR-V",
+   "ts": 1797620400
   },
   "79450826": {
    "bid": 80,
