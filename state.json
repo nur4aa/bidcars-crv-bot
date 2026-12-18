@@ -2,21 +2,6 @@
  "digest_date": "2026-12-17",
  "fetched_at": 1797523238,
  "lots": {
-  "48842326": {
-   "bid": 200,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "48842326",
-   "odometer": 38455,
-   "status": "On Approval",
-   "title": "2020 Honda CR-V",
-   "ts": 1797519600
-  },
   "55578676": {
    "bid": 1100,
    "color": "Gray",
@@ -47,21 +32,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1797595200
   },
-  "73610706": {
-   "bid": 0,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MA - INTERNATIONAL OFFSITE AUCTION",
-   "lot": "73610706",
-   "odometer": 83301,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1797519600
-  },
   "75034686": {
    "bid": 0,
    "color": "Gray",
@@ -91,21 +61,6 @@
    "status": "Pure Sale",
    "title": "2020 Honda CR-V",
    "ts": 1797606000
-  },
-  "75526516": {
-   "bid": 200,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "75526516",
-   "odometer": 85066,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797519600
   },
   "77434776": {
    "bid": 4550,
@@ -151,36 +106,6 @@
    "status": "Pure Sale",
    "title": "2022 Honda CR-V",
    "ts": 1797606000
-  },
-  "80657566": {
-   "bid": 0,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "80657566",
-   "odometer": 42820,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797519600
-  },
-  "81100556": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "81100556",
-   "odometer": 27369,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797519600
   }
  },
  "reminded": {
