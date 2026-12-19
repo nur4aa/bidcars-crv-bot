@@ -2,51 +2,6 @@
  "digest_date": "2026-12-18",
  "fetched_at": 1797609637,
  "lots": {
-  "55578676": {
-   "bid": 1100,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "OH - COLUMBUS",
-   "lot": "55578676",
-   "odometer": 57014,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797606000
-  },
-  "75034686": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "GA - ATLANTA WEST",
-   "lot": "75034686",
-   "odometer": 88416,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1797606000
-  },
-  "75392526": {
-   "bid": 0,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - DETROIT",
-   "lot": "75392526",
-   "odometer": 50208,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797606000
-  },
   "75658736": {
    "bid": 5900,
    "color": "White",
@@ -121,21 +76,6 @@
    "status": "Pure Sale",
    "title": "2020 Honda CR-V",
    "ts": 1797620400
-  },
-  "79450826": {
-   "bid": 80,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "OH - DAYTON",
-   "lot": "79450826",
-   "odometer": 99350,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797606000
   }
  },
  "reminded": {
