@@ -1,53 +1,7 @@
 {
  "digest_date": "2026-12-19",
  "fetched_at": 1797696040,
- "lots": {
-  "75658736": {
-   "bid": 5900,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "WA - PASCO",
-   "lot": "75658736",
-   "odometer": 59965,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797624000
-  },
-  "78336266": {
-   "bid": 5500,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "WA - SPANAWAY",
-   "lot": "78336266",
-   "odometer": 82976,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1797624000
-  },
-  "79374656": {
-   "bid": 3950,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CA - REDDING",
-   "lot": "79374656",
-   "odometer": 77979,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1797624000
-  }
- },
+ "lots": {},
  "reminded": {
   "48842326@1797519600": 1797516033,
   "55578676@1797606000": 1797602437,
