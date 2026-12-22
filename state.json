@@ -17,21 +17,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1797904800
   },
-  "64320516": {
-   "bid": 9700,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - SYRACUSE",
-   "lot": "64320516",
-   "odometer": 45633,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1797865200
-  },
   "72673836": {
    "bid": 3150,
    "color": "Gray",
@@ -122,21 +107,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1797951600
   },
-  "76059366": {
-   "bid": 350,
-   "color": "Gray",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "76059366",
-   "odometer": 81310,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797865200
-  },
   "76147636": {
    "bid": 6700,
    "color": "Gray",
@@ -166,21 +136,6 @@
    "status": "On Minimum Bid",
    "title": "2022 Honda CR-V",
    "ts": 1797883200
-  },
-  "79050396": {
-   "bid": 200,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - ALBANY",
-   "lot": "79050396",
-   "odometer": 96795,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797865200
   },
   "79889696": {
    "bid": 150,
@@ -241,21 +196,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1797883200
-  },
-  "81720706": {
-   "bid": 450,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - SYRACUSE",
-   "lot": "81720706",
-   "odometer": 961,
-   "status": "On Approval",
-   "title": "2021 Honda CR-V",
-   "ts": 1797865200
   }
  },
  "reminded": {
