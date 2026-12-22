@@ -77,21 +77,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1797962400
   },
-  "76147636": {
-   "bid": 6700,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CA - MARTINEZ",
-   "lot": "76147636",
-   "odometer": 48742,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1797883200
-  },
   "76393536": {
    "bid": 300,
    "color": "Gray",
@@ -167,21 +152,6 @@
    "title": "2021 Honda CR-V",
    "ts": 1798038000
   },
-  "78683536": {
-   "bid": 7000,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CA - MARTINEZ",
-   "lot": "78683536",
-   "odometer": 49412,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1797883200
-  },
   "78751336": {
    "bid": 475,
    "color": "Gray",
@@ -226,51 +196,6 @@
    "status": "Pure Sale",
    "title": "2020 Honda CR-V",
    "ts": 1797951600
-  },
-  "80442756": {
-   "bid": 3200,
-   "color": "Gray",
-   "damage": "VANDALISM",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "CA - MARTINEZ",
-   "lot": "80442756",
-   "odometer": 54827,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797883200
-  },
-  "80621886": {
-   "bid": 5400,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "WA - NORTH SEATTLE",
-   "lot": "80621886",
-   "odometer": 72482,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1797883200
-  },
-  "81058346": {
-   "bid": 2400,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "WA - NORTH SEATTLE",
-   "lot": "81058346",
-   "odometer": 64386,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1797883200
   },
   "81384466": {
    "bid": 0,
