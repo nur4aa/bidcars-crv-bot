@@ -47,36 +47,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1798124400
   },
-  "73082216": {
-   "bid": 6700,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "AL - BIRMINGHAM",
-   "lot": "73082216",
-   "odometer": 95941,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1797962400
-  },
-  "75238046": {
-   "bid": 2950,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "KS - KANSAS CITY",
-   "lot": "75238046",
-   "odometer": 42080,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1797962400
-  },
   "76023046": {
    "bid": 3950,
    "color": "Gray",
