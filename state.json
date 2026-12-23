@@ -17,36 +17,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1797962400
   },
-  "73741326": {
-   "bid": 350,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Electric And Gas Hybrid",
-   "hybrid": true,
-   "location": "NY - NEWBURGH",
-   "lot": "73741326",
-   "odometer": 58469,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797951600
-  },
-  "75095736": {
-   "bid": 0,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - DETROIT",
-   "lot": "75095736",
-   "odometer": 67682,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797951600
-  },
   "75238046": {
    "bid": 2950,
    "color": "Gray",
@@ -166,21 +136,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1798038000
-  },
-  "79889696": {
-   "bid": 150,
-   "color": "Gray",
-   "damage": "UNKNOWN",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NJ - GLASSBORO EAST",
-   "lot": "79889696",
-   "odometer": 53177,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1797951600
   },
   "81384466": {
    "bid": 0,
