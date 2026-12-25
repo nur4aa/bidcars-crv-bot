@@ -17,21 +17,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1798135200
   },
-  "48842326": {
-   "bid": 0,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "48842326",
-   "odometer": 38455,
-   "status": "On Approval",
-   "title": "2020 Honda CR-V",
-   "ts": 1798124400
-  },
   "59426066": {
    "bid": 2150,
    "color": "Silver",
@@ -62,21 +47,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1798135200
   },
-  "70225056": {
-   "bid": 0,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NJ - SOMERVILLE",
-   "lot": "70225056",
-   "odometer": 92490,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1798124400
-  },
   "70716896": {
    "bid": 7100,
    "color": "Gray",
@@ -92,36 +62,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1798135200
   },
-  "71954846": {
-   "bid": 0,
-   "color": "Silver",
-   "damage": "TOP/ROOF",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CT - HARTFORD SPRINGFIELD",
-   "lot": "71954846",
-   "odometer": 96258,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1798124400
-  },
-  "77871856": {
-   "bid": 0,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "77871856",
-   "odometer": 21300,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1798124400
-  },
   "78288046": {
    "bid": 3100,
    "color": "Gray",
@@ -136,36 +76,6 @@
    "status": "On Minimum Bid",
    "title": "2022 Honda CR-V",
    "ts": 1798142400
-  },
-  "80967666": {
-   "bid": 0,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "WV - CHARLESTON",
-   "lot": "80967666",
-   "odometer": 55175,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1798124400
-  },
-  "81850066": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - NEWBURGH",
-   "lot": "81850066",
-   "odometer": 64034,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1798124400
   }
  },
  "reminded": {
