@@ -1,23 +1,7 @@
 {
  "digest_date": "2026-12-25",
  "fetched_at": 1798214439,
- "lots": {
-  "78288046": {
-   "bid": 3100,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NV - RENO",
-   "lot": "78288046",
-   "odometer": 31743,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1798142400
-  }
- },
+ "lots": {},
  "reminded": {
   "48313506@1798135200": 1798131644,
   "48842326@1798124400": 1798120839,
