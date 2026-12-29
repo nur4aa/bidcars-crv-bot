@@ -47,21 +47,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1798556400
   },
-  "74939446": {
-   "bid": 800,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "VA - RICHMOND",
-   "lot": "74939446",
-   "odometer": 81837,
-   "status": "Pure Sale",
-   "title": "2021 Honda CR-V",
-   "ts": 1798470000
-  },
   "75992206": {
    "bid": 2550,
    "color": "White",
@@ -137,21 +122,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1798480800
   },
-  "78730146": {
-   "bid": 250,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "VA - RICHMOND",
-   "lot": "78730146",
-   "odometer": 80097,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1798470000
-  },
   "79225256": {
    "bid": 275,
    "color": "Gray",
@@ -166,36 +136,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1798556400
-  },
-  "79497366": {
-   "bid": 6200,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "OH - DAYTON",
-   "lot": "79497366",
-   "odometer": 65247,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1798470000
-  },
-  "80516596": {
-   "bid": 2250,
-   "color": "Silver",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "VA - RICHMOND",
-   "lot": "80516596",
-   "odometer": 64465,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1798470000
   },
   "80752616": {
    "bid": 6500,
@@ -241,36 +181,6 @@
    "status": "Pure Sale",
    "title": "2021 Honda CR-V",
    "ts": 1798556400
-  },
-  "81720706": {
-   "bid": 400,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - SYRACUSE",
-   "lot": "81720706",
-   "odometer": 961,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1798470000
-  },
-  "82803576": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "FL - MIAMI CENTRAL",
-   "lot": "82803576",
-   "odometer": 32109,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1798470000
   },
   "86371905": {
    "bid": 6000,
