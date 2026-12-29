@@ -17,21 +17,6 @@
    "title": "2020 Honda CR-V",
    "ts": 1798596000
   },
-  "59478116": {
-   "bid": 3550,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "WI - MILWAUKEE SOUTH",
-   "lot": "59478116",
-   "odometer": 74335,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1798480800
-  },
   "65043726": {
    "bid": 5600,
    "color": "White",
@@ -151,21 +136,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1798556400
-  },
-  "77548566": {
-   "bid": 6400,
-   "color": "Gray",
-   "damage": "VANDALISM",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "IN - DYER",
-   "lot": "77548566",
-   "odometer": 41654,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1798480800
   },
   "77804236": {
    "bid": 6600,
@@ -331,21 +301,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1798642800
-  },
-  "86371905": {
-   "bid": 6000,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "IL - CHICAGO SOUTH",
-   "lot": "86371905",
-   "odometer": 38445,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1798480800
   }
  },
  "reminded": {
@@ -359,6 +314,7 @@
   "76227636@1798556400": 1798552842,
   "76894306@1798556400": 1798552842,
   "77548566@1798480800": 1798477238,
+  "77804236@1798570800": 1798567242,
   "78730146@1798470000": 1798466441,
   "79225256@1798556400": 1798552842,
   "79497366@1798470000": 1798466441,
