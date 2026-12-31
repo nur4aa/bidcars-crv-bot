@@ -62,21 +62,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1798729200
   },
-  "77935036": {
-   "bid": 700,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MA - FREETOWN",
-   "lot": "77935036",
-   "odometer": 38226,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1798642800
-  },
   "78824346": {
    "bid": 1900,
    "color": "Gray",
@@ -91,21 +76,6 @@
    "status": "On Minimum Bid",
    "title": "2021 Honda CR-V",
    "ts": 1798729200
-  },
-  "79287436": {
-   "bid": 250,
-   "color": "Gray",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "SC - SPARTANBURG",
-   "lot": "79287436",
-   "odometer": 60802,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1798642800
   },
   "79288266": {
    "bid": 0,
@@ -122,21 +92,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1798729200
   },
-  "79635586": {
-   "bid": 0,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MA - INTERNATIONAL OFFSITE AUCTION",
-   "lot": "79635586",
-   "odometer": 73106,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1798642800
-  },
   "81409506": {
    "bid": 90,
    "color": "White",
@@ -151,21 +106,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1798729200
-  },
-  "82693016": {
-   "bid": 375,
-   "color": "Silver",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - LONG ISLAND",
-   "lot": "82693016",
-   "odometer": 50745,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1798642800
   },
   "82803576": {
    "bid": 7900,
