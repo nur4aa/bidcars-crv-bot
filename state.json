@@ -181,21 +181,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1798729200
-  },
-  "82803576": {
-   "bid": 7900,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "FL - MIAMI CENTRAL",
-   "lot": "82803576",
-   "odometer": 32109,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1798682400
   }
  },
  "reminded": {
