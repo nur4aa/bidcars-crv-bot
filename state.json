@@ -2,21 +2,6 @@
  "digest_date": "2026-12-31",
  "fetched_at": 1798732839,
  "lots": {
-  "48842326": {
-   "bid": 0,
-   "color": "White",
-   "damage": "REAR END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MI - WAYLAND",
-   "lot": "48842326",
-   "odometer": 38455,
-   "status": "On Approval",
-   "title": "2020 Honda CR-V",
-   "ts": 1798729200
-  },
   "70716896": {
    "bid": 3500,
    "color": "Gray",
@@ -31,21 +16,6 @@
    "status": "On Minimum Bid",
    "title": "2022 Honda CR-V",
    "ts": 1798740000
-  },
-  "70782456": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "MISSING/ALTERED VIN",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "CT - HARTFORD",
-   "lot": "70782456",
-   "odometer": 17496,
-   "status": "Pure Sale",
-   "title": "2020 Honda CR-V",
-   "ts": 1798729200
   },
   "71765606": {
    "bid": 3200,
@@ -92,51 +62,6 @@
    "title": "2022 Honda CR-V",
    "ts": 1798747200
   },
-  "76726736": {
-   "bid": 0,
-   "color": "White",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "NY - ROCHESTER",
-   "lot": "76726736",
-   "odometer": 31448,
-   "status": "Pure Sale",
-   "title": "2022 Honda CR-V",
-   "ts": 1798729200
-  },
-  "78824346": {
-   "bid": 1900,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "PA - PHILADELPHIA",
-   "lot": "78824346",
-   "odometer": 52702,
-   "status": "On Minimum Bid",
-   "title": "2021 Honda CR-V",
-   "ts": 1798729200
-  },
-  "79288266": {
-   "bid": 0,
-   "color": "Gray",
-   "damage": "FRONT END",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "MD - BALTIMORE EAST",
-   "lot": "79288266",
-   "odometer": 56408,
-   "status": "On Minimum Bid",
-   "title": "2022 Honda CR-V",
-   "ts": 1798729200
-  },
   "81299446": {
    "bid": 200,
    "color": "Silver",
@@ -166,21 +91,6 @@
    "status": "On Minimum Bid",
    "title": "2020 Honda CR-V",
    "ts": 1798747200
-  },
-  "81409506": {
-   "bid": 90,
-   "color": "White",
-   "damage": "SIDE",
-   "doc": "",
-   "drive": "All Wheel Drive",
-   "fuel": "Gasoline",
-   "hybrid": false,
-   "location": "OH - CLEVELAND WEST",
-   "lot": "81409506",
-   "odometer": 53611,
-   "status": "On Minimum Bid",
-   "title": "2020 Honda CR-V",
-   "ts": 1798729200
   }
  },
  "reminded": {
